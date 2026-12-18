@@ -1,0 +1,64 @@
+
+> @prumod/factory-test-public@1.0.0 check
+> npm run lint && npm test
+
+
+> @prumod/factory-test-public@1.0.0 lint
+> node scripts/lint.js
+
+
+> @prumod/factory-test-public@1.0.0 test
+> node --test
+
+TAP version 13
+# Subtest: capitalize upper-cases the first letter
+ok 1 - capitalize upper-cases the first letter
+  ---
+  duration_ms: 1.607233
+  type: 'test'
+  ...
+# Subtest: capitalize leaves the rest of the string unchanged
+ok 2 - capitalize leaves the rest of the string unchanged
+  ---
+  duration_ms: 0.346322
+  type: 'test'
+  ...
+# Subtest: capitalize handles the empty string
+ok 3 - capitalize handles the empty string
+  ---
+  duration_ms: 0.233664
+  type: 'test'
+  ...
+# Subtest: capitalize does not trim leading whitespace
+ok 4 - capitalize does not trim leading whitespace
+  ---
+  duration_ms: 0.235603
+  type: 'test'
+  ...
+# Subtest: wordCount counts words in normal input
+ok 5 - wordCount counts words in normal input
+  ---
+  duration_ms: 1.650201
+  type: 'test'
+  ...
+# Subtest: wordCount returns 0 for the empty string
+ok 6 - wordCount returns 0 for the empty string
+  ---
+  duration_ms: 0.272462
+  type: 'test'
+  ...
+# Subtest: wordCount ignores extra and mixed whitespace
+ok 7 - wordCount ignores extra and mixed whitespace
+  ---
+  duration_ms: 0.354363
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 146.265362
