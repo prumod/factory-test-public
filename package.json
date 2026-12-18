@@ -1,0 +1,23 @@
+{
+  "name": "@prumod/factory-test-public",
+  "version": "1.0.0",
+  "description": "A small Node.js string helper app for testing pull request delivery.",
+  "private": true,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/prumod/factory-test-public.git"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test",
+    "lint": "node scripts/lint.js",
+    "check": "npm run lint && npm test",
+    "check:secrets": "bash scripts/security.sh secrets",
+    "check:workflows": "bash scripts/security.sh workflows"
+  }
+}
